@@ -116,15 +116,20 @@ for para in doc.paragraphs:
 
 ### Step 5 · 保存
 
-输出文件保存到桌面：
-```
-/Users/Admin/Desktop/[会议主题]会议纪要.md
-```
+输出文件保存到用户桌面（跨平台自动适配）：
+- **macOS / Linux：** `~/Desktop/[会议主题]会议纪要.md`
+- **Windows：** `C:\Users\<用户名>\Desktop\[会议主题]会议纪要.md`
 
 文件名规则：
 - 以对方公司名或会议主题命名
 - 后缀"会议纪要"
 - 使用 .md 格式
+
+**查看方式（跨平台建议）：**
+输出的 .md 文件可直接用以下工具打开，自动渲染为富文本：
+- **macOS / iOS：** One Markdown（App Store 免费）
+- **Windows：** Typora、MarkText（均为免费）
+- **全平台：** VS Code + Markdown Preview 插件、Notion（导入）、Obsidian
 
 ## 质量检查
 
